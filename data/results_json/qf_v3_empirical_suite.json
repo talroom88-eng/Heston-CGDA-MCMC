@@ -1,0 +1,487 @@
+{
+  "raw_audit": {
+    "funnel": [
+      {
+        "step": "Raw DCE HistoryDayQuotes (2024)",
+        "rows": 74584,
+        "unique_contracts": 662,
+        "trading_days": 242,
+        "puts": 37292,
+        "calls": 37292
+      },
+      {
+        "step": "Put options only (cp == 'P')",
+        "rows": 37292,
+        "unique_contracts": 331,
+        "trading_days": 242,
+        "puts": 37292,
+        "calls": 0
+      },
+      {
+        "step": "Matched underlying futures settlement",
+        "rows": 32242,
+        "unique_contracts": 297,
+        "trading_days": 241,
+        "puts": 32242,
+        "calls": 0
+      },
+      {
+        "step": "Matched option expiry calendar",
+        "rows": 30495,
+        "unique_contracts": 266,
+        "trading_days": 241,
+        "puts": 30495,
+        "calls": 0
+      },
+      {
+        "step": "Active quotes (Settle > 0 and Volume > 0)",
+        "rows": 13891,
+        "unique_contracts": 254,
+        "trading_days": 241,
+        "puts": 13891,
+        "calls": 0
+      },
+      {
+        "step": "Maturity window (7/365 <= tau <= 0.50 yr)",
+        "rows": 11016,
+        "unique_contracts": 249,
+        "trading_days": 241,
+        "puts": 11016,
+        "calls": 0
+      },
+      {
+        "step": "Moneyness window (|log(F/K)| <= 0.35)",
+        "rows": 11016,
+        "unique_contracts": 249,
+        "trading_days": 241,
+        "puts": 11016,
+        "calls": 0
+      },
+      {
+        "step": "Strictly positive time value (m_i > 0)",
+        "rows": 10522,
+        "unique_contracts": 239,
+        "trading_days": 241,
+        "puts": 10522,
+        "calls": 0
+      }
+    ],
+    "clean_puts_rows": 9672,
+    "clean_puts_days": 241,
+    "multimaturity_2plus_rows": 9672,
+    "multimaturity_2plus_days": 241,
+    "multimaturity_3plus_days": 178,
+    "m_dist_active_before_tv_filter": {
+      "n_total": 11016,
+      "lt_0": 0,
+      "eq_0": 494,
+      "0_to_0.5_ticks": 0,
+      "0.5_to_1_ticks": 887,
+      "1_to_2_ticks": 299,
+      "gt_2_ticks": 9336,
+      "pct_eq_0": 4.484386347131445,
+      "pct_lt_0": 0.0,
+      "pct_le_0.5": 4.484386347131445,
+      "sample_m_ticks_near_zero": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "m_ticks_near_zero_hist": {
+      "bins": [
+        -2.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        50.0,
+        1000.0
+      ],
+      "counts": [
+        0,
+        0,
+        494,
+        0,
+        887,
+        643,
+        596,
+        2691,
+        5705
+      ]
+    },
+    "example_contract": {
+      "contract": "m2409-P-3300",
+      "trade_date": "2024-03-15",
+      "futures_symbol": "m2409",
+      "option_expiry": "2024-08-07",
+      "option_type": "Put (American, DCE futures option)",
+      "K_cny": 3300.0,
+      "F_settle_cny": 3299.0,
+      "opt_settle_cny": 160.5,
+      "opt_settle_prev_cny": 169.5,
+      "volume": 446,
+      "oi": 1408,
+      "exercise_volume": 0,
+      "dce_iv_pct": 19.43,
+      "dce_delta": -0.47,
+      "tau_yr": 0.3972602739726027,
+      "x_log_F_over_K": -0.0003030762259901,
+      "u_mkt": 0.0486363636363636,
+      "intrinsic_cny": 1.0,
+      "time_val_ticks": 319.0
+    }
+  },
+  "continuous_upper_bound_9467": {
+    "r_1pct": {
+      "median_ub_cny": 0.14186548181527014,
+      "p90_ub_cny": 0.8196312873072122,
+      "max_ub_cny": 3.078168416567114,
+      "median_ub_ticks": 0.2837309636305403,
+      "pct_ub_lt_0.5_tick": 62.882547559966916,
+      "pct_ub_lt_1.0_tick": 79.45616211745245,
+      "pct_ub_ge_2.0_tick": 6.854838709677419
+    },
+    "r_2pct": {
+      "median_ub_cny": 0.28408590642761516,
+      "p90_ub_cny": 1.6420750694298905,
+      "max_ub_cny": 6.170029204233434,
+      "median_ub_ticks": 0.5681718128552303,
+      "pct_ub_lt_0.5_tick": 47.36352357320099,
+      "pct_ub_lt_1.0_tick": 62.85153019023987,
+      "pct_ub_ge_2.0_tick": 20.585194375516956
+    },
+    "r_3pct": {
+      "median_ub_cny": 0.4264796293811951,
+      "p90_ub_cny": 2.466808368720463,
+      "max_ub_cny": 9.27564326968163,
+      "median_ub_ticks": 0.8529592587623902,
+      "pct_ub_lt_0.5_tick": 39.87799834574028,
+      "pct_ub_lt_1.0_tick": 53.52564102564102,
+      "pct_ub_ge_2.0_tick": 30.21091811414392
+    }
+  },
+  "matched_6_dates_eep_and_floor": {
+    "n_total_quotes_6d": 244,
+    "date_summaries": [
+      {
+        "date": "2024-01-02",
+        "n_quotes": 50,
+        "phi_A": [
+          0.036156208851505035,
+          1.44227575867356,
+          0.02000333270344647,
+          0.15000000000000002,
+          0.03296088258412325
+        ],
+        "phi_E": [
+          0.03607074694955882,
+          1.3699768957791152,
+          0.02000000000000043,
+          0.1524583074446322,
+          0.07230843445228877
+        ],
+        "rmse_Ah_at_phiA": 0.44076204835379573,
+        "rmse_E_at_phiE": 0.41400374858789313,
+        "rmse_Ah_at_phiE": 0.4979088090568176,
+        "mae_floor_vs_Ah": 0.17108637049216605,
+        "rmse_floor_vs_y": 0.46497761297161994,
+        "mean_eep_cny": 0.12395613302702793,
+        "median_eep_cny": 0.02393034216024427,
+        "max_eep_cny": 1.4755056966619122,
+        "mean_eep_ticks": 0.24791226605405586,
+        "max_eep_ticks": 2.9510113933238244,
+        "pct_exceed_cont_ub": 16.0,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.16700924345517718,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.2100827762968994,
+        "max_misuse_cny": 0.6289743108524704,
+        "mae_dF_misuse": 0.0007303146240096633,
+        "mae_dF_floor": 0.0031240640228552396,
+        "mean_eep_r1_cny": 0.025861329541701082,
+        "mean_eep_r3_cny": 0.23138343935561587
+      },
+      {
+        "date": "2024-03-01",
+        "n_quotes": 43,
+        "phi_A": [
+          0.03031133567114486,
+          0.7175049623570511,
+          0.07321931432920382,
+          0.3135687548272377,
+          0.07603421473814741
+        ],
+        "phi_E": [
+          0.030216631534359654,
+          0.6621446260169401,
+          0.07999999988983922,
+          0.33732988939616876,
+          0.08696576250962704
+        ],
+        "rmse_Ah_at_phiA": 2.826951432334122,
+        "rmse_E_at_phiE": 2.822791355180553,
+        "rmse_Ah_at_phiE": 2.828326810601121,
+        "mae_floor_vs_Ah": 0.08495709909616544,
+        "rmse_floor_vs_y": 2.8259094883864386,
+        "mean_eep_cny": 0.023471382375954232,
+        "median_eep_cny": 0.020181700224030763,
+        "max_eep_cny": 0.4788074195759009,
+        "mean_eep_ticks": 0.046942764751908464,
+        "max_eep_ticks": 0.9576148391518018,
+        "pct_exceed_cont_ub": 16.27906976744186,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.10179968019789375,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.12997282006593697,
+        "max_misuse_cny": 0.41961417595652506,
+        "mae_dF_misuse": 0.0009564691100897388,
+        "mae_dF_floor": 0.002750214630540177,
+        "mean_eep_r1_cny": -0.02046709440208096,
+        "mean_eep_r3_cny": 0.07202990980889752
+      },
+      {
+        "date": "2024-05-06",
+        "n_quotes": 48,
+        "phi_A": [
+          0.05397991360690332,
+          3.9999999999993596,
+          0.020000000000071485,
+          0.6172447076715037,
+          0.21254315037988705
+        ],
+        "phi_E": [
+          0.0541698874352233,
+          3.9999999999999987,
+          0.020000000000002214,
+          0.6328950693099937,
+          0.2119631736827775
+        ],
+        "rmse_Ah_at_phiA": 2.9069751290695462,
+        "rmse_E_at_phiE": 2.856635668881079,
+        "rmse_Ah_at_phiE": 2.906859030096982,
+        "mae_floor_vs_Ah": 0.05880590304229243,
+        "rmse_floor_vs_y": 2.8578399296801864,
+        "mean_eep_cny": 0.024233139934490177,
+        "median_eep_cny": 0.012812479921502584,
+        "max_eep_cny": 0.4353081725607808,
+        "mean_eep_ticks": 0.048466279868980354,
+        "max_eep_ticks": 0.8706163451215616,
+        "pct_exceed_cont_ub": 18.75,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.06768475322879103,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.0802621221864761,
+        "max_misuse_cny": 0.19987786189426515,
+        "mae_dF_misuse": 0.0004163198681912425,
+        "mae_dF_floor": 0.003016882526173671,
+        "mean_eep_r1_cny": -0.006958171113950007,
+        "mean_eep_r3_cny": 0.058813050115247976
+      },
+      {
+        "date": "2024-07-01",
+        "n_quotes": 46,
+        "phi_A": [
+          0.05138011393237425,
+          3.9999999997860165,
+          0.020000000005125827,
+          0.899999999777956,
+          0.15803584182095057
+        ],
+        "phi_E": [
+          0.05150561583411625,
+          3.9999999999993356,
+          0.020000000000306464,
+          0.8999999999999505,
+          0.16040785383212086
+        ],
+        "rmse_Ah_at_phiA": 7.649202203551093,
+        "rmse_E_at_phiE": 7.5794253833215555,
+        "rmse_Ah_at_phiE": 7.649316838990255,
+        "mae_floor_vs_Ah": 0.12471035729335946,
+        "rmse_floor_vs_y": 7.579877513218158,
+        "mean_eep_cny": 0.06860720010561837,
+        "median_eep_cny": 0.035777815835825066,
+        "max_eep_cny": 0.6470816535331778,
+        "mean_eep_ticks": 0.13721440021123674,
+        "max_eep_ticks": 1.2941633070663556,
+        "pct_exceed_cont_ub": 17.391304347826086,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.059613926393555394,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.08422627798984518,
+        "max_misuse_cny": 0.1901994972320722,
+        "mae_dF_misuse": 0.00019439393942858102,
+        "mae_dF_floor": 0.0023727254417902043,
+        "mean_eep_r1_cny": 0.0033030916369838252,
+        "mean_eep_r3_cny": 0.1419055748412163
+      },
+      {
+        "date": "2024-09-02",
+        "n_quotes": 31,
+        "phi_A": [
+          0.025527739120920254,
+          3.999999999887792,
+          0.03370812438986621,
+          0.15000000000000002,
+          0.030173605910350006
+        ],
+        "phi_E": [
+          0.02550122674332701,
+          3.9999999855819475,
+          0.0338974704160088,
+          0.1500000002921603,
+          0.07572481653412863
+        ],
+        "rmse_Ah_at_phiA": 0.244212436662464,
+        "rmse_E_at_phiE": 0.18197238500888194,
+        "rmse_Ah_at_phiE": 0.293782485423666,
+        "mae_floor_vs_Ah": 0.12067271608565908,
+        "rmse_floor_vs_y": 0.243047397756078,
+        "mean_eep_cny": 0.10410973734117811,
+        "median_eep_cny": 0.022260764338594197,
+        "max_eep_cny": 1.0105944879609865,
+        "mean_eep_ticks": 0.20821947468235621,
+        "max_eep_ticks": 2.021188975921973,
+        "pct_exceed_cont_ub": 16.129032258064516,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.13197465304253378,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.16027031075165085,
+        "max_misuse_cny": 0.3410491339504915,
+        "mae_dF_misuse": 0.0006412862723039508,
+        "mae_dF_floor": 0.0032705672011257153,
+        "mean_eep_r1_cny": 0.03709952354732392,
+        "mean_eep_r3_cny": 0.17817768881940352
+      },
+      {
+        "date": "2024-11-04",
+        "n_quotes": 26,
+        "phi_A": [
+          0.0786965228424084,
+          2.986587620202725,
+          0.020000000088178267,
+          0.15026403266743268,
+          -0.03398953281436231
+        ],
+        "phi_E": [
+          0.07837283636778776,
+          2.8913552573613504,
+          0.020000000000000004,
+          0.1894061236010712,
+          0.05579440174741609
+        ],
+        "rmse_Ah_at_phiA": 1.110996627667414,
+        "rmse_E_at_phiE": 1.1089094294511825,
+        "rmse_Ah_at_phiE": 1.197941971665598,
+        "mae_floor_vs_Ah": 0.2486259822870909,
+        "rmse_floor_vs_y": 1.179260887006866,
+        "mean_eep_cny": 0.22607331307752637,
+        "median_eep_cny": 0.03498376196243491,
+        "max_eep_cny": 2.7671152501404777,
+        "mean_eep_ticks": 0.45214662615505274,
+        "max_eep_ticks": 5.534230500280955,
+        "pct_exceed_cont_ub": 3.8461538461538463,
+        "mae_misuse_Ah_phiE_minus_phiA": 0.2923877773444621,
+        "rmse_misuse_Ah_phiE_minus_phiA": 0.3908937582292839,
+        "max_misuse_cny": 1.1802227683569981,
+        "mae_dF_misuse": 0.0016110002596737955,
+        "mae_dF_floor": 0.0035797579925110016,
+        "mean_eep_r1_cny": 0.07731658354879495,
+        "mean_eep_r3_cny": 0.3872847906584433
+      }
+    ],
+    "eep_buckets": [
+      {
+        "bucket": "Negative (<0)",
+        "n": 80,
+        "pct": 32.78688524590164,
+        "n_dates": 6,
+        "floor_mae_cny": 0.06462785807852608,
+        "floor_p95_cny": 0.16308034543918595,
+        "floor_gt_1tick_pct": 0.0,
+        "floor_df_mae": 0.004007130611849778,
+        "mean_eep_ticks": -0.12925571615705217,
+        "misuse_mae_cny": 0.09971933939976071
+      },
+      {
+        "bucket": "[0, 0.5) ticks",
+        "n": 138,
+        "pct": 56.557377049180324,
+        "n_dates": 6,
+        "floor_mae_cny": 0.059252060408658956,
+        "floor_p95_cny": 0.1938596569555756,
+        "floor_gt_1tick_pct": 0.0,
+        "floor_df_mae": 0.002153825567185745,
+        "mean_eep_ticks": 0.11850412081731791,
+        "misuse_mae_cny": 0.09919965080709042
+      },
+      {
+        "bucket": "[0.5, 1.0) ticks",
+        "n": 13,
+        "pct": 5.327868852459017,
+        "n_dates": 6,
+        "floor_mae_cny": 0.35716605330820417,
+        "floor_p95_cny": 0.4807384879840811,
+        "floor_gt_1tick_pct": 0.0,
+        "floor_df_mae": 0.003431974119071112,
+        "mean_eep_ticks": 0.7143321066164083,
+        "misuse_mae_cny": 0.2856588202935134
+      },
+      {
+        "bucket": "[1.0, 2.0) ticks",
+        "n": 8,
+        "pct": 3.278688524590164,
+        "n_dates": 4,
+        "floor_mae_cny": 0.7085308303062448,
+        "floor_p95_cny": 0.8567515484433897,
+        "floor_gt_1tick_pct": 100.0,
+        "floor_df_mae": 0.0039883648910390285,
+        "mean_eep_ticks": 1.4170616606124895,
+        "misuse_mae_cny": 0.29968821843446847
+      },
+      {
+        "bucket": ">= 2.0 ticks",
+        "n": 5,
+        "pct": 2.0491803278688523,
+        "n_dates": 3,
+        "floor_mae_cny": 1.4627089974508294,
+        "floor_p95_cny": 2.5087933394447646,
+        "floor_gt_1tick_pct": 100.0,
+        "floor_df_mae": 0.00571169859580134,
+        "mean_eep_ticks": 2.9254179949016588,
+        "misuse_mae_cny": 0.5268168541955219
+      }
+    ],
+    "overall_6d": {
+      "mean_rmse_Ah_at_phiA": 2.529849979606406,
+      "mean_rmse_E_at_phiE": 2.4939563284051904,
+      "mean_rmse_Ah_at_phiE": 2.562355990972407,
+      "mean_floor_mae_cny": 0.1269342758417532,
+      "p95_floor_err_cny": 0.5370458442710767,
+      "max_floor_err_cny": 2.7671152501404777,
+      "mean_floor_df_mae": 0.0029626207085035176,
+      "mean_eep_cny": 0.08455535251157216,
+      "median_eep_cny": 0.022559003554570106,
+      "p90_eep_cny": 0.2713174447363744,
+      "max_eep_cny": 2.7671152501404777,
+      "mean_eep_ticks": 0.16911070502314432,
+      "max_eep_ticks": 5.534230500280955,
+      "pct_neg_eep": 32.78688524590164,
+      "pct_exceed_ub": 15.573770491803279,
+      "mean_misuse_mae_cny": 0.12464038379355889,
+      "mean_misuse_rmse_cny": 0.1848538209190905,
+      "max_misuse_cny": 1.1802227683569981,
+      "mean_eep_r1_cny": 0.019359210459795467,
+      "mean_eep_r3_cny": 0.17826574226647074
+    },
+    "static_arbitrage_6d": {
+      "model_n_pairs": 225,
+      "model_slope_viol": 0,
+      "model_conv_viol": 0,
+      "mkt_n_pairs": 225,
+      "mkt_slope_viol": 0,
+      "mkt_conv_viol": 0
+    }
+  }
+}

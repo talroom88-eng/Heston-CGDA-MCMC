@@ -1,0 +1,62 @@
+{
+  "nominal_box": {
+    "bounds_lo": [
+      0.01,
+      0.5,
+      0.02,
+      0.15,
+      -0.6
+    ],
+    "bounds_hi": [
+      0.25,
+      4.0,
+      0.08,
+      0.9,
+      0.6
+    ],
+    "in_sample_24d_mean_rmse": 1.6136535682421176,
+    "in_sample_24d_median_rmse": 0.9222819475128372,
+    "bound_hit_pct": {
+      "v0": 0.0,
+      "kappa": 75.0,
+      "theta": 41.666666666666664,
+      "sigma": 33.333333333333336,
+      "rho": 0.0
+    },
+    "loeo_24d_mean_rmse": 6.410771335445209,
+    "loeo_24d_median_rmse": 4.196165751745863,
+    "next_day_is_mean_rmse": 1.49844965570613,
+    "next_day_oos_mean_rmse": 2.9220276070021622,
+    "next_day_oos_median_rmse": 2.56664371813165
+  },
+  "expanded_box": {
+    "bounds_lo": [
+      0.005,
+      0.05,
+      0.005,
+      0.05,
+      -0.95
+    ],
+    "bounds_hi": [
+      0.4,
+      12.0,
+      0.25,
+      2.5,
+      0.95
+    ],
+    "in_sample_24d_mean_rmse": 1.1585497870856452,
+    "in_sample_24d_median_rmse": 0.5554163113808506,
+    "bound_hit_pct": {
+      "v0": 0.0,
+      "kappa": 33.333333333333336,
+      "theta": 16.666666666666668,
+      "sigma": 4.166666666666667,
+      "rho": 0.0
+    },
+    "loeo_24d_mean_rmse": 6.386117250817251,
+    "loeo_24d_median_rmse": 4.224249706725024,
+    "next_day_is_mean_rmse": 0.9936464073455697,
+    "next_day_oos_mean_rmse": 2.5777568734359018,
+    "next_day_oos_median_rmse": 2.409362430244249
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "fom_reliability_audit": {
+    "mu_feller_violating": [
+      1.0,
+      0.03,
+      0.55,
+      -0.75
+    ],
+    "feller_ratio_2kth_over_sig2": 0.19834710743801648,
+    "spatial_16x64_vs_64x256": {
+      "l2_abs": 0.00014969761015246603,
+      "l2_rel": 0.0010164506770767919,
+      "linf": 0.001970755288015342
+    },
+    "spatial_32x128_vs_64x256": {
+      "l2_abs": 3.65293773770199e-05,
+      "l2_rel": 0.00024803542508292916,
+      "linf": 0.00044724833114896667
+    },
+    "temporal_dt005_vs_dt00125": {
+      "l2_abs": 7.292487736783727e-06,
+      "l2_rel": 4.9515217618215226e-05,
+      "linf": 1.6704253630456245e-05
+    },
+    "temporal_dt0025_vs_dt00125": {
+      "l2_abs": 2.0441337832509647e-06,
+      "l2_rel": 1.3879451398715306e-05,
+      "linf": 4.625107012712348e-06
+    },
+    "domain_default_vs_expanded": {
+      "l2_abs": 2.1317411211366495e-05,
+      "l2_rel": 0.00014474508380098581,
+      "linf": 0.00023339216700021814
+    },
+    "obstacle_violation_32x128": 0.0,
+    "mono_x_violation_32x128": 0.0,
+    "obstacle_violation_64x256": 0.0,
+    "mono_x_violation_64x256": 0.0,
+    "wall_s": 20.92375622399959
+  },
+  "conformal_binomial_cis": {
+    "linf_112_of_120": {
+      "pct": 93.33333333333333,
+      "cp95_pct": [
+        87.2863251760787,
+        97.07808156862036
+      ]
+    },
+    "l2_113_of_120": {
+      "pct": 94.16666666666667,
+      "cp95_pct": [
+        88.35016203543854,
+        97.62279762094809
+      ]
+    }
+  },
+  "arithmetic_and_prop4_audit": {
+    "breakeven_table2_tau025": 82.09805223006137,
+    "breakeven_20case_all_tau": 134.35139480590186,
+    "ratio_of_medians_20case": 120.62319538017324,
+    "dce_mae_pct_of_tick": 7.494000000000001,
+    "dce_p95_pct_of_tick": 20.948,
+    "panelB_fom_reduction_vs_direct_fom_pct": 50.35971223021583,
+    "panelB_fom_reduction_vs_150_steps_pct": 54.0,
+    "prop4_sigma_min_median": 0.0010320321811288467,
+    "prop4_c_sc_gauss_newton": 1.0650904228855646e-06,
+    "prop4_cond_median": 12.71660312783155,
+    "prop4_bound_corrected_4deltaF": 0.42206784709576595
+  }
+}
